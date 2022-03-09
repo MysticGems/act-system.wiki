@@ -36,6 +36,8 @@ _Examine:_ Modifies actions that get information about an object.  Traits matter
 
 _Maneuver:_ Modifies physical movement, running, climbing, balancing, and so forth.
 
+> I'm not sure about this one. I don't know if it has any actual in-game use.
+
 _Heal:_ By itself, this skill modifies basic first aid that anyone can perform.  With the Doctor trait it is used to treat all kinds of problems.
 
 _Tinker:_ Modifies attempts to work with technology, usually repairing items.  With the Engineer trait, tinkering includes building and inventing devices.
