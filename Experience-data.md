@@ -8,12 +8,14 @@ Sections:
 * `attributes`: a normalized vector representing resilience, drive, & insight.
 * `skills`: A `^` delimited strided list of skill, value pairs (string, float)
 * `traits`: A `^` delimited list of traits
-* `sex` (for Sex Act!): integer, a bit field for gender and orientation.
-  * male: `0x1`
-  * female: `0x2`
-  * herm/intersex: `0x3` = ( `0x1` & `0x2` )
-  * attracted to males: `0x4`
-  * attracted to females: `0x8`
+* `background`: 
+  * `name`: Character name if not the same as display name. Limited to ASCII characters
+  * `sex` (for Sex Act!): integer, a bit field for gender and orientation.
+    * male: `0x1`
+    * female: `0x2`
+    * herm/intersex: `0x3` = ( `0x1` & `0x2` )
+    * attracted to males: `0x4`
+    * attracted to females: `0x8`
 
 # Achievments
 
