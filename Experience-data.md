@@ -21,7 +21,7 @@ Sections:
 
 **Key:** `<character key>-Achievements`
 
-**Values:** A `§` delimited list of achievements. Keep achievement names short, and use only lowercase characters a-z.
+**Values:** A `^` delimited list of achievements. Keep achievement names short, and use only lowercase characters a-z.
 
 For multi-leveled achievements, use `achievement^level` where level is an integer. Example: Grant the achievement `sephiroth^7` rather than `malkuth§yesod§netzach§hod§tiphereth§chesed§geburah`
 
