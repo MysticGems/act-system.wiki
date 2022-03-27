@@ -26,4 +26,10 @@ Sections:
 For multi-leveled achievements, use `achievement^level` where level is an integer. Example: Grant the achievement `sephiroth^7` rather than `malkuth§yesod§netzach§hod§tiphereth§chesed§geburah`
 
 When granting achievements, be careful of overwriting ones already attained.
+
+# System Values
+
+**Key:** `power-update-pin`
+
+**Value:** The PIN to be used by the `llRemoteLoadScriptPin()` function when updating scripts in user HUDs. This ensures that the updater is compiled for the experience, and therefore that the developer is a known quantity.
  
