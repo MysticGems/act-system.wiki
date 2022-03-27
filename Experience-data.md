@@ -29,7 +29,7 @@ When granting achievements, be careful of overwriting ones already attained.
 
 # System Values
 
-**Key:** `power-update-pin`
+**Key:** `hud-update-pin`
 
-**Value:** The PIN to be used by the `llRemoteLoadScriptPin()` function when updating scripts in user HUDs. This ensures that the updater is compiled for the experience, and therefore that the developer is a known quantity.
+**Value:** The PIN to be used by the `llRemoteLoadScriptPin()` function when updating scripts in user HUDs. This ensures that the updater is compiled for the experience, and therefore that the developer is a known quantity. Storing it in the key/value store also allows for key rotation.
  
