@@ -8,6 +8,9 @@ The Act! HUD has ten default controls, four hot buttons, and three information b
 
 This button activates the Role-Play menu.
 
+**Reload:**
+  Reloads your character data. Use this after updating your character.
+
 **Statistics:**
   This dumps your current Act! character sheet to chat, so you can see your capabilities for yourself.
 
