@@ -14,7 +14,7 @@ There are three primary attributes:
 
 Based on your attributes, Act! calculates your resources, which will fluctuate as they are used.
 
-_Morale:_ Act! does not concern itself with damage so much as with your willingness to fight on.  Attacks will lower your morale, but lower it less if you defend successfully.  Morale is based on resilience and drive.  Your morale is shown by a green bar on your HUD or meter.
+_Endurance:_ Act! does not concern itself with damage so much as with your willingness to fight on; in Sex Act!, people trying to arouse you will also erode your Endurance, which you can recover through orgasm. Your Endurance will be lowered less if you resist (or, in combat, defend). Endurance is based on Resilience and Drive.
 
 _Focus:_ Using any power or special ability requires focus.  Your maximum focus is based on your drive and insight, but you must work up to the maximum; your focus will drift to a middle value based solely on drive.  As you study a problem or gain knowledge of a foe, it will increase; using a special power will lower it temporarily.  If your focus drops below zero, using further focus will decrease your maximum focus; if your maximum drops to zero you are as surely defeated as if you had lost all morale.  Your focus is shown by a blue bar on your HUD or meter.
 
