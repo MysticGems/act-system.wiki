@@ -4,6 +4,10 @@ The Act! HUD has ten default controls, four hot buttons, and three information b
 
 # Standard Controls
 
+## [[images/Act!.png]]/[[images/Sex Act!.png]] Act!/Sex Act! toggle
+
+This button turns Sex Act! off and on; the icon will reflect whether you're using it or not. With Sex Act! on, you can't engage in combat. Click to switch.
+
 ## [[images/role-play.png]] Role Play
 
 This button activates the Role-Play menu.
@@ -17,21 +21,23 @@ This button activates the Role-Play menu.
 **Morale & Focus:**
   This toggles reporting of changes to your Morale and Focus values to chat. This is a backup to the status bars, if you want to see precise values as they come and go.
 
-## [[images/inventory.png]] Inventory
-
-This brings up the menu to manage your in-HUD inventory, used by Act! for things like food and knowledge that aren't well-represented by in-world objects. (Not yet implemented.)
-
 ## [[images/follow.png]] Follow Mode
 
 Walking and talking in SL is hard, but in fiction a lot of conversations happen that way. While active, this will have you automatically follow your target, so you can focus on other things. Like any attempt to walk and do other things at the same time, watch out; you may trip or get stuck.
 
-## [[images/focus.png]] Focus
+## [[images/clock.png]] Time Mode
 
-Clicking and holding will prevent you from doing anything else, but when you release the button your Focus will be increased.
+When this icon is green, you are using clock-based time. How often you can act, the frequency with which you automatically act, and how long it takes for your abilities to prepare and cool down are measured in actual seconds.
 
-## [[images/sex.png]] Sex
+When it is blue, you are taking turns. Your turn clock is advanced when you speak in open chat _or_ when you use an ability. Until your targets have all taken a turn, further posts in open chat won't count, and no other abilities can be used. The icon will be brighter blue when it is your turn. Clicking the brighter blue icon will take an automatic action without requiring you to post in chat, such as if you are playing entirely in IMs.
 
-Activates various Sex Act! functions. (Not yet implemented.)
+Sex Act! will switch you automatically to turn-based time if you are sitting on a piece of furniture with another avatar, or if your target is in turn based time, or if you take a Sex Act! action, or if one is taken on you. Standing up will switch you back to clock-based time.
+
+## [[images/bang.png]] Action
+
+In Act!, this button puts you into combat; you will also automatically go into combat if you are attacked. You will automatically attack your target every few seconds unless you are resisting or unable to take action. Toggling the button takes you out of combat.
+
+In Sex Act!, the behavior is similar, but you start attempting to arouse your target instead of attacking them. If someone attempts to arouse you and you are not in combat, you will switch automatically to Sex Act! and this will come on. See the [[Sex Act! manual]] for more details.
 
 ## [[images/shield.png]] Resist
 
@@ -42,6 +48,8 @@ During combat or sex, toggling this button has you attempt to defend yourself or
 Many activities in Act! require you to have a target. If you click this button while your camera is focused on an avatar, that avatar will become your target.
 
 The situation is a little more complicated if the avatar is sitting. You need to target the seat, not the avatar; this can be tricky if the animation has the avatar off to one side. If only one avatar is sitting on the item, or if they are sitting on it with you, that avatar will be targeted. (Other cases aren't yet defined. I'm working on a better way to handle this.)
+
+> Proposed: Target all co-sitters, but menu to pick a primary target.
 
 ## [[images/quest.png]] Quest Tracker
 
@@ -83,21 +91,21 @@ Pulls up a menu to manage this HUD's functions.
 **RESET:**
   Performs a reset of all scripts in the HUD. Use this if something is seriously kerblooie.
 
-# Hot Buttons
+# Ability slots
 
-The square hot buttons toward the center of your HUD are places to install special powers as you gain them. They will be blank at first, and get icons when powers are installed in them. Click the icon to activate the power. The border will turn white; the power may then need a few seconds to fully activate. After it activates, the border will dim, and the icon may also dim; if the icon is dimmed, the power is in cooldown, and cannot be used again until the button relights. You will get chat notifications of these power states as well.
+The square buttons toward the center of your HUD are places to install special abilities as you gain them. They will be blank at first, and get icons when abilities are installed in them. Click the icon to activate the power. The border will turn white; the ability may then need a few seconds to fully activate (called _induction time_). After it activates, the border will dim, and the icon may also dim; if the icon is dimmed, the ability is in _cooldown_, and cannot be used again until the button relights. You will get chat notifications of these power states as well.
 
-See the pages for the particular powers for more details.
+See the pages for the particular ability for more details.
 
 # Information Bars
 
-## Morale
+## Endurance
 
-Your Morale is shown by a green bar on the left side of your HUD. Act! does not concern itself with damage so much as with your willingness to fight on.  Attacks will lower your morale, but lower it less if you defend successfully.  Morale is based on Resilience and Drive.
+Your _Endurance_ is shown by a green bar on the left side of your HUD. Act! does not concern itself with damage so much as with your willingness to fight on; in Sex Act!, people trying to arouse you will also erode your Endurance, which you can recover through orgasm.  Your Endurance will be lowered less if you resist (or, in combat, defend).  Endurance is based on Resilience and Drive.
 
 ## Focus
 
-Your Focus is shown by a blue bar near the middle of the HUD. Taking any action requires Focus.  Your maximum Focus is based on your Drive and Insight, but you must work up to the maximum; your Focus will drift to a middle value based solely on Drive.  As you study a problem or gain knowledge of a foe, it will increase; taking actions will temporarily lower it.  If your Focus drops below zero, using further Focus will decrease your maximum Focus; if your maximum drops to zero you are unable to act.
+Your _Focus_ is shown by a blue bar near the middle of the HUD. Taking any action requires Focus.  Your maximum Focus is based on your Drive and Insight, but you must work up to the maximum; your Focus will drift to a middle value based solely on Drive.  As you study a problem or gain knowledge of a foe, it will increase; taking actions will temporarily lower it.  If your Focus drops below zero, using further Focus will decrease your maximum Focus; if your maximum drops to zero you are unable to act.
 
 ## Target
 
@@ -113,9 +121,10 @@ The target status line is red, on the right of your HUD. It shows you your targe
 
 If your target is also an Act! character, you will get a small indicator of their current Morale and Focus and other Act! details.
 
-* `♥︎_▂▄▆█` – Morale mini-bar
-* `☯_▂▄▆█` – Focus mini-bar
 * `⚤` – target is using Sex Act!
+* `⮑` – target is using turn-based time
+* `♥︎_▂▄▆█` – Morale mini-bar
+* `⚡️_▂▄▆█` – Focus mini-bar
 * `⊘` – target is Stunned
 * `☤` – target is Wounded
 * `◉` – target is Restrained
