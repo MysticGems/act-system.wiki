@@ -4,7 +4,7 @@ The Act! HUD has ten default controls, four hot buttons, and three information b
 
 # Standard Controls
 
-## [[images/Act!.png]]/[[images/Sex Act!.png]] Act!/Sex Act! toggle
+## [[images/Act!.png]] Act!/Sex Act! toggle
 
 This button turns Sex Act! off and on; the icon will reflect whether you're using it or not. With Sex Act! on, you can't engage in combat. Click to switch.
 
@@ -25,11 +25,11 @@ This button activates the Role-Play menu.
 
 Walking and talking in SL is hard, but in fiction a lot of conversations happen that way. While active, this will have you automatically follow your target, so you can focus on other things. Like any attempt to walk and do other things at the same time, watch out; you may trip or get stuck.
 
-## [[images/clock.png]] Time Mode
+## [[images/clock.png]]/[[images/repeat.png]] Time Mode
 
-When this icon is green, you are using clock-based time. How often you can act, the frequency with which you automatically act, and how long it takes for your abilities to prepare and cool down are measured in actual seconds.
+When this icon looks like a clock, you are using clock-based time. How often you can act, the frequency with which you automatically act, and how long it takes for your abilities to prepare and cool down are measured in actual seconds.
 
-When it is blue, you are taking turns. Your turn clock is advanced when you speak in open chat _or_ when you use an ability. Until your targets have all taken a turn, further posts in open chat won't count, and no other abilities can be used. The icon will be brighter blue when it is your turn. Clicking the brighter blue icon will take an automatic action without requiring you to post in chat, such as if you are playing entirely in IMs.
+When it is a circular arrow, you are taking turns. Your turn clock is advanced when you speak in open chat _or_ when you use an ability. Until your targets have all taken a turn, further posts in open chat won't count, and no other abilities can be used. The icon will be brighter when it is your turn. Clicking the brighter icon will take an automatic action without requiring you to post in chat, such as if you are playing entirely in IMs.
 
 Sex Act! will switch you automatically to turn-based time if you are sitting on a piece of furniture with another avatar, or if your target is in turn based time, or if you take a Sex Act! action, or if one is taken on you. Standing up will switch you back to clock-based time.
 
