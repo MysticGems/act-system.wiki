@@ -4,19 +4,21 @@ The Act! HUD has ten default controls, four hot buttons, and three information b
 
 # Standard Controls
 
-## [[images/Act!.png]] Act!/Sex Act! toggle
+## [[images/role-play.png]][[images/sex.png]] Role Play
 
-This button turns Sex Act! off and on; the icon will reflect whether you're using it or not. With Sex Act! on, you can't engage in combat. Click to switch.
+This button activates the Role-Play menu. It will show dramatic masks if you are using standard Act!, and the male/female symbols if you are using Sex Act!.
 
-## [[images/role-play.png]] Role Play
+**Act/Sex Act!:**
+  Switches you between standard Act! and Sex Act!. With Sex Act! on, you can't engage in combat. Click to switch. If you are attacked in combat you will automatically switch to standard Act! mode. If you want to use Sex Act!, you must manually switch.
 
-This button activates the Role-Play menu.
-
-**Reload:**
-  Reloads your character data. Use this after updating your character.
+**Peace Mode:**
+  This disables both combat and Sex Act!. Use this if you don't want to engage in any conflict or contest with other characters. You may still lose Endurance to threats in the environment, and abilities still consume Focus.
 
 **Statistics:**
   This dumps your current Act! character sheet to chat, so you can see your capabilities for yourself.
+
+**Reload:**
+  Reloads your character data. Use this after updating your character.
 
 **Morale & Focus:**
   This toggles reporting of changes to your Morale and Focus values to chat. This is a backup to the status bars, if you want to see precise values as they come and go.
@@ -122,7 +124,7 @@ The target status line is red, on the right of your HUD. It shows you your targe
 If your target is also an Act! character, you will get a small indicator of their current Morale and Focus and other Act! details.
 
 * `⚤` – target is using Sex Act!
-* `⮑` – target is using turn-based time
+* `↺` – target is using turn-based time
 * `♥︎_▂▄▆█` – Morale mini-bar
 * `⚡️_▂▄▆█` – Focus mini-bar
 * `⊘` – target is Stunned
