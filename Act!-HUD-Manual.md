@@ -8,7 +8,7 @@ The Act! HUD has ten default controls, four hot buttons, and three information b
 
 This button activates the Role-Play menu. It will show dramatic masks if you are using standard Act!, and the male/female symbols if you are using Sex Act!.
 
-**Act/Sex Act!:**
+**Sex Act! on/off:**
   Switches you between standard Act! and Sex Act!. With Sex Act! on, you can't engage in combat. Click to switch. If you are attacked in combat you will automatically switch to standard Act! mode. If you want to use Sex Act!, you must manually switch.
 
 **Peace Mode:**
@@ -20,8 +20,8 @@ This button activates the Role-Play menu. It will show dramatic masks if you are
 **Reload:**
   Reloads your character data. Use this after updating your character.
 
-**Morale & Focus:**
-  This toggles reporting of changes to your Morale and Focus values to chat. This is a backup to the status bars, if you want to see precise values as they come and go.
+**Say Status:**
+  This toggles reporting of changes to your Endurance and Focus values to chat. This is a backup to the status bars, if you want to see precise values as they come and go.
 
 ## [[images/follow.png]] Follow Mode
 
@@ -103,7 +103,7 @@ See the pages for the particular ability for more details.
 
 ## Endurance
 
-Your _Endurance_ is shown by a green bar on the left side of your HUD. Act! does not concern itself with damage so much as with your willingness to fight on; in Sex Act!, people trying to arouse you will also erode your Endurance, which you can recover through orgasm.  Your Endurance will be lowered less if you resist (or, in combat, defend).  Endurance is based on Resilience and Drive.
+Your _Endurance_ is shown by a green bar on the left side of your HUD (red bar if using Sex Act!). Act! does not concern itself with damage so much as with your willingness to fight on; in Sex Act!, people trying to arouse you will also erode your Endurance, which you can recover through orgasm.  Your Endurance will be lowered less if you resist (or, in combat, defend).  Endurance is based on Resilience and Drive.
 
 ## Focus
 
