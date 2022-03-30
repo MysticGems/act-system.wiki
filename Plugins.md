@@ -1,0 +1,1 @@
+The Act! HUD supports a plugin architecture so that additional functionality can be embedded without adding more attachments.
