@@ -1,3 +1,7 @@
+[[Character Definition]] • [[Act! HUD Manual]]
+
+----
+
 In my experience in as a resident of the Second Life® world, systems attempting to provide mechanics for role-playing games are mostly built on a model of first-person shooters, with a light patina of healing thrown over it -- more about combat that anything else. I feel like this plays directly into the biggest weaknesses of the platform and ignores the rich possibilities of user-generated content.
 
 Act! is an attempt to address those shortcomings. Foremost, Act! aims to be customizable. Act! provides a way for users to create their own challenges and tasks for Act! characters, using only a notecard to configure things. A door may open only for supernatural beings, or a forge may give up crafted items only to those with the skill to forge them. Residents can customize their abilities' animations and appearance.
