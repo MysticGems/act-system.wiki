@@ -88,7 +88,7 @@ To power the various power rings, a character needs one of these traits.  They c
 
 _Rage:_ You have great rage or hatred in your heart.  It may be a cold burning to avenge wrongs done you, or the hot fire of unreasoning prejudice.  You’d die happy if you could destroy the object of your rage.
 
-_Need:_ There is something you more than merely want; you need to possess it, control it, keep it close to you at all times.  Without it, you are empty.  Love and need are often confused... or combined.
+_Desire:_ There is something you more than merely want; you need to possess it, control it, keep it close to you at all times.  Without it, you are empty.  Love and desire are often confused... or combined.
 
 _Fear:_ You can inspire great fear in others – beyond the rational fear your abilities would suggest.  This trait is often rooted in madness.
 
