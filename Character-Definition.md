@@ -20,7 +20,7 @@ _Focus:_ Using any power or special ability requires focus.  Your maximum focus 
 
 ### Missing Attributes
 
-Act! does not assign attribute values to several areas that role-playing systems traditionally have rated.  Exceptional strength is usually a power.  Dexterity and perception are combined into Insight.  There is no representation of character intelligence; when these are not Insight actions, they are usually simple tests for the presence of a trait, or puzzles for the player to work out.
+Act! does not assign attribute values to several areas that role-playing systems traditionally have rated.  Exceptional strength is usually an ability.  Dexterity and perception are combined into Insight.  There is no representation of character intelligence; when these are not Insight actions, they are usually simple tests for the presence of a trait, or puzzles for the player to work out.
 
 ## Skills
 
@@ -30,17 +30,21 @@ Skills provide modifiers to groups of actions, ranging from –1.0 (no chance of
 
 _Deceive:_ Modifies attempts to trick, lie, or disguise oneself.
 
-_Drive:_ Governs vehicle operation, including riding animals.  The Pilot trait lets you operate unconventional vehicles, but this skill helps you operate them well.
+_Drive:_ Governs vehicle operation, including riding animals.  The Pilot trait lets you operate unconventional vehicles, but this skill helps you operate them well. (( This is confusingly named, given the Attribute of the same name. ))
 
 _Examine:_ Modifies actions that get information about an object.  Traits matter a lot here; a Magician can examine magic items, while a Healer examines patients.
 
+_Lift:_ Modifies physical actions that require physical strength. This is one of the kinds of tests where Drive is used more often than other attributes.
+
 _Maneuver:_ Modifies physical movement, running, climbing, balancing, and so forth.
 
-> I'm not sure about this one. I don't know if it has any actual in-game use.
+(( I'm not sure about this one. I don't know if it has any actual in-game use. ))
 
 _Heal:_ By itself, this skill modifies basic first aid that anyone can perform.  With the Doctor trait it is used to treat all kinds of problems.
 
-_Tinker:_ Modifies attempts to work with technology, usually repairing items.  With the Engineer trait, tinkering includes building and inventing devices.
+_Stamina:_ You can sustain physical activity for long periods with less loss of Focus or Endurance. This doesn’t help you against combat loss of Endurance, though.
+
+_Tinker:_ Modifies attempts to work with technology, usually repairing items.  With the Engineer trait, tinkering includes building and inventing devices. With the Magician trait, it applies to magic items.
 
 ## Traits
 
