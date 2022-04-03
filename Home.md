@@ -2,7 +2,7 @@
 
 ----
 
-In my experience in as a resident of the Second Life® world, systems attempting to provide mechanics for role-playing games are mostly built on a model of first-person shooters, with a light patina of healing thrown over it -- more about combat that anything else. I feel like this plays directly into the biggest weaknesses of the platform and ignores the rich possibilities of user-generated content.
+In my experience in as a resident of the Second Life® world¹, systems attempting to provide mechanics for role-playing games are mostly built on a model of first-person shooters, with a light patina of healing thrown over it -- more about combat that anything else. I feel like this plays directly into the biggest weaknesses of the platform and ignores the rich possibilities of user-generated content.
 
 Act! is an attempt to address those shortcomings. Foremost, Act! aims to be customizable. Act! provides a way for users to create their own challenges and tasks for Act! characters, using only a notecard to configure things. A door may open only for supernatural beings, or a forge may give up crafted items only to those with the skill to forge them. Residents can customize their abilities' animations and appearance.
 
@@ -31,6 +31,8 @@ Magic Act! attempts to bring a magic system to Act! based on real-world occult t
 Adult role-play is a thriving part of the Second Life® experience. Sex Act! aims to integrate sex with the rest of Act!. If sex is a part of your role-playing experience, Sex Act! will try to take it into account when you explore new territories and meet new challenges.
 
 ----
+
+¹: Blame this awkward phrasing on the [requirements for using the trademark](https://secondlife.com/corporate/trademark).
 
 Second Life® is a trademark of Linden Research, Inc. Nothing here is affiliated with or sponsored by Linden Research.
 
