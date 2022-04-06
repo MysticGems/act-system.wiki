@@ -30,6 +30,6 @@ Anal causes increased Endurance loss for both partners.
 
 ## Orgasm
 
-When a character's Endurance is exhausted, they orgasm; they can also orgasm at any time. Orgasm costs Focus, restores some Endurance, automatically switches the character to resist rather than act, and puts the character in a period of accelerated recovery until the character reaches full Endurance or takes an action.
+When a character's Endurance is exhausted, they orgasm; they can also orgasm at any time. Orgasm costs Focus, restores some Endurance, automatically switches the character to be Passive rather than act, and puts the character in a period of accelerated recovery until the character reaches full Endurance or is no longer Passive.
 
 Orgasm on multiple consecutive turns has no effect.
